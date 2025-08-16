@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-This document provides comprehensive technical documentation for the Stock Market Dashboard Web Application, developed as an internship assignment for JarNox. The application is designed to provide users with a clean, responsive interface to view real-time stock market data and historical trends for various companies. It demonstrates proficiency in full-stack web development, API integration, and data visualization.
+This document provides comprehensive technical documentation for the Stock Market Dashboard Web Application. The application is designed to provide users with a clean, responsive interface to view real-time stock market data and historical trends for various companies. It demonstrates proficiency in full-stack web development, API integration, and data visualization.
 
 ## 2. Project Overview
 
@@ -193,8 +193,3 @@ As outlined in the README, several enhancements can be made to this application:
 -   **Real-time Data Streaming**: Utilize WebSockets to provide real-time stock price updates instead of periodic polling.
 -   **Multi-market Support**: Extend the application to support stock exchanges beyond India (e.g., NYSE, NASDAQ).
 -   **Deployment and Dockerization**: Prepare the application for production deployment by containerizing it with Docker and deploying to cloud platforms like Render, Railway, or Vercel.
-
-## 9. Conclusion
-
-This Stock Market Dashboard Web Application successfully fulfills the requirements of the JarNox internship assignment, showcasing a solid understanding of modern web development practices, API integration, and data visualization. The modular design and clear architecture make it extensible and maintainable for future enhancements.
-
